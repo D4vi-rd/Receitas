@@ -136,6 +136,39 @@ body {
         }
     }
 
+    & .nutri {
+        color: var(--Stone-600);
+        margin-inline: 50px;
+        padding-bottom: 30px;
+
+
+        h2 {
+            color: var(--Brown);
+            margin-block: 20px;
+        }
+
+        
+
+        .borde {
+            display: flex;
+            margin-inline: 50px;
+            
+            justify-content: space-between;
+            padding: 5px;
+
+            
+            
+
+            span {
+                margin-right: 300px;
+                text-align: left;
+                color: var(--Brown);
+                font-weight: bold;
+                
+            }
+        }
+    }
+
 }
 
 
